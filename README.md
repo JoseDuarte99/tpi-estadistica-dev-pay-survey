@@ -148,3 +148,8 @@ El informe escrito se encuentra en:
 ```text
 Informe TFI - Dev_pay_survey.pdf
 ```
+
+## Autores
+
+- [Ignaciodiaz23](https://github.com/Ignaciodiaz23)
+- [JoseDuarte99](https://github.com/JoseDuarte99)
