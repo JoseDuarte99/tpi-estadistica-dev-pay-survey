@@ -1,0 +1,19 @@
+# Base original pesada: se consume desde Hugging Face
+datos/Dev_pay_survey.csv
+datos/Dev_pay_survey.zip
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Configuración local de OpenCode
+.opencode/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db

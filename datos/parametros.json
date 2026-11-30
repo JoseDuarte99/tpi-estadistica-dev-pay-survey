@@ -1,0 +1,87 @@
+{
+  "proyecto": "Trabajo Final Integrador - Probabilidad y Estadística",
+  "integrantes": [
+    "Duarte, José Esteban",
+    "Díaz, Juan Ignacio"
+  ],
+  "semilla": 42,
+  "generador_aleatorio": "np.random.default_rng(42) / random.Random(42)",
+  "fuente_datos": {
+    "plataforma": "Hugging Face",
+    "usuario": "joseduarte99",
+    "dataset_original": "joseduarte99/Dev_pay_survey",
+    "dataset_limpio": "joseduarte99/Dev_pay_survey_TPI"
+  },
+  "archivos": {
+    "base_original": "datos/Dev_pay_survey.csv",
+    "base_limpia": "datos/Dev_pay_survey_TPI.csv",
+    "base_original_en_github": false,
+    "motivo": "El archivo original pesa 137592 KB y supera el límite de GitHub; se consume desde Hugging Face.",
+    "tamanio_base_original_kb": 137592
+  },
+  "columnas_seleccionadas": [
+    "ConvertedCompYearly",
+    "Country",
+    "RemoteWork",
+    "WorkExp",
+    "YearsCode",
+    "EdLevel",
+    "DevType",
+    "LanguageHaveWorkedWith",
+    "OrgSize"
+  ],
+  "filtros": {
+    "salario": "ConvertedCompYearly > 0 y no nulo",
+    "pais": "Country no nulo y distinto de 'None'",
+    "rol": "DevType contiene 'Developer'",
+    "duplicados": "eliminación de duplicados exactos",
+    "paises_top": 75
+  },
+  "poblacion": {
+    "n": 15311,
+    "paises": 75,
+    "mediana_salario_usd": 73375.0,
+    "casos_sobre_mediana": 7639,
+    "casos_hasta_mediana": 7672,
+    "proporcion_sobre_mediana": 0.4989223434132323,
+    "variable_evento_b": "ConvertedCompYearly > mediana_salario_usd"
+  },
+  "paises_top_10": {
+    "United States of America": 3214,
+    "Germany": 1352,
+    "United Kingdom of Great Britain and Northern Ireland": 969,
+    "India": 765,
+    "France": 637,
+    "Canada": 602,
+    "Ukraine": 565,
+    "Brazil": 448,
+    "Poland": 434,
+    "Netherlands": 400
+  },
+  "clasificador_naive_bayes": {
+    "variable_objetivo": "NivelSalarial",
+    "predictoras": [
+      "Country",
+      "EdLevel",
+      "GrupoExperiencia"
+    ],
+    "cortes_experiencia_anios": [
+      5,
+      15
+    ],
+    "etiquetas_experiencia": [
+      "0–5 años",
+      "6–15 años",
+      "Más de 15 años"
+    ],
+    "proporcion_prueba": 0.25,
+    "casos_completos": 15139,
+    "entrenamiento": 11354,
+    "prueba": 3785,
+    "suavizado": "Laplace (+1)"
+  },
+  "simulacion": {
+    "repeticiones": 10000,
+    "tamano_muestra": 10
+  }
+}

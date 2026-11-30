@@ -1,0 +1,10 @@
+# Dependencias del notebook tfi_legajo_26216-y-31147.ipynb
+datasets>=2.19.0
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+scipy>=1.10.0
+pycountry>=24.6.0
+ipython>=8.0.0
+jupyterlab>=4.0.0
