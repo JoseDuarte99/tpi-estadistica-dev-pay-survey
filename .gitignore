@@ -2,6 +2,9 @@
 datos/Dev_pay_survey.csv
 datos/Dev_pay_survey.zip
 
+# Presentación generada localmente
+Presentacion TFI - Dev_pay_survey.html
+
 # Caché de Python
 __pycache__/
 *.py[cod]
