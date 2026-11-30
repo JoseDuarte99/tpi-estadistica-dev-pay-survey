@@ -1,6 +1,5 @@
 # Base original pesada: se consume desde Hugging Face
 datos/Dev_pay_survey.csv
-datos/Dev_pay_survey.zip
 
 # Presentación generada localmente
 Presentacion TFI - Dev_pay_survey.html
