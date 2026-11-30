@@ -66,6 +66,7 @@ proyecto/
 ├── funciones.py                    # funciones propias del trabajo
 ├── requirements.txt
 ├── README.md
+├── Presentacion_Fase1_y_Fase2_Dev_pay_survey.html
 └── Informe TFI - Dev_pay_survey.pdf
 ```
 
@@ -148,6 +149,14 @@ El informe escrito se encuentra en:
 ```text
 Informe TFI - Dev_pay_survey.pdf
 ```
+
+## Presentación
+
+La presentación de las Fases 1 y 2 se puede ver online:
+
+**[Abrir presentación](https://raw.githack.com/JoseDuarte99/tpi-estadistica-dev-pay-survey/main/Presentacion_Fase1_y_Fase2_Dev_pay_survey.html)**
+
+También está incluida en el repositorio como [`Presentacion_Fase1_y_Fase2_Dev_pay_survey.html`](Presentacion_Fase1_y_Fase2_Dev_pay_survey.html). Para navegar: flechas del teclado o botones inferiores; `F` activa pantalla completa.
 
 ## Autores
 
